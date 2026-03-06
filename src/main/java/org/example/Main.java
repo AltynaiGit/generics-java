@@ -1,16 +1,13 @@
 package org.example;
 
 public class Main {
-    public static <T extends Comparable<T>> T max(T a, T b) {
-        if (a.compareTo(b) > 0) {
-            return a;
-        } else {
-            return b;
+        public static void main (String[]args){
+            Pair<String, Integer> p = new Pair<>("возраст", 20);
+            System.out.println(p.getFirst());
+            System.out.println(p.getSecond());
+
+            Pair<Integer, String> swapped = p.swap();
+            System.out.println(swapped.getFirst());
+            System.out.println(swapped.getSecond());
         }
     }
-    static void main() {
-        System.out.println(max(3, 7));
-        System.out.println(max("яблоко", "банан"));
-        System.out.println(max(3.14, 2.71));
-    }
-}
